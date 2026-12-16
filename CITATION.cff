@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this greeting program using the details below."
+title: "Hello, GitHub! Internship Greeting Program"
+authors:
+  - family-names: Bensaid
+    given-names: Achraf
+repository-code: "https://github.com/bensaidachraf485-cell/ACHRAF-BENSAID"
+type: software
